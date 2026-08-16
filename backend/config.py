@@ -23,7 +23,7 @@ class Settings(BaseSettings):
     debug: bool = False
 
     # Database
-    database_url: str = "sqlite+aiosqlite:///./kukky.db"
+    database_url: str = "sqlite+aiosqlite:///./omnigen.db"
 
     # Storage
     storage_path: str = "./storage/outputs"

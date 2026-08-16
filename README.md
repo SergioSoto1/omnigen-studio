@@ -1,11 +1,11 @@
-# KUKKY — AI Generation Platform
+# OmniGen AI — AI Generation Platform
 
 Personal platform for generating images and videos with AI, consuming provider APIs directly without intermediaries.
 
 ## Architecture
 
 ```
-KUKKY/
+omnigen-studio/
 ├── backend/               # FastAPI (Python)
 │   ├── main.py            # Entry point
 │   ├── config.py          # Settings

@@ -1,5 +1,5 @@
 /**
- * API client for communicating with the KUKKY backend.
+ * API client for communicating with the OmniGen AI backend.
  *
  * All requests go through these functions so we have a single
  * place to handle errors, base URL, and headers.

@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "KUKKY — AI Generation Platform",
+  title: "OmniGen AI — AI Generation Platform",
   description:
     "Personal platform for generating images and videos with AI. Supports Kling, ByteDance, and more.",
 };

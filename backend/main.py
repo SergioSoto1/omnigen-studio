@@ -1,5 +1,5 @@
 """
-KUKKY — AI Generation Platform
+OmniGen AI — AI Generation Platform
 
 FastAPI application entry point.
 """
@@ -35,7 +35,7 @@ logger = logging.getLogger(__name__)
 async def lifespan(app: FastAPI):
     """Application lifespan — startup and shutdown logic."""
     # Startup
-    logger.info("🚀 Starting KUKKY AI Generation Platform")
+    logger.info("🚀 Starting OmniGen AI Generation Platform")
     await init_db()
     logger.info("✅ Database initialized")
 
@@ -58,12 +58,12 @@ async def lifespan(app: FastAPI):
         await polling_task
     except asyncio.CancelledError:
         pass
-    logger.info("👋 KUKKY shut down cleanly")
+    logger.info("👋 OmniGen AI shut down cleanly")
 
 
 # Create the FastAPI app
 app = FastAPI(
-    title="KUKKY — AI Generation Platform",
+    title="OmniGen AI — AI Generation Platform",
     description="Personal platform for AI image and video generation",
     version="1.0.0",
     lifespan=lifespan,

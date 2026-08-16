@@ -29,7 +29,7 @@ export function Sidebar() {
           </div>
           <div>
             <h1 className="text-lg font-bold tracking-tight bg-gradient-to-r from-white to-zinc-400 bg-clip-text text-transparent">
-              KUKKY
+              OmniGen
             </h1>
             <p className="text-[10px] text-muted-foreground uppercase tracking-widest">
               AI Studio
